@@ -1,4 +1,7 @@
-Below is a screenshot with numbered component(s) of the interface and descriptions of what they are and a quick snippet of what it does. If the result is visual, an image included below the description.
+Below are screenshots with numbered component(s) of the interface and descriptions of what they are and a quick snippet of what it does. If the result is visual, an image included below the description.
+
+## Managed Groups Section
+This is the section that will be opened up when first opening the application.
 
 ![First opening window](https://i.imgur.com/6xB7oH2.jpg)
 
@@ -24,3 +27,42 @@ Below is a screenshot with numbered component(s) of the interface and descriptio
 7. **Delete this group entirely.** Clicking this will open a warning modal to confirm that you really want to delete the group.
 
 ![](https://i.imgur.com/GdOhbVH.png)
+
+8. **GroupItems list.** This will be a list of channel(s), playlist(s), and/or video(s). 
+
+## Search Comments Section
+
+![](https://i.imgur.com/0BoqedG.png)
+
+1. **Video context sidebar.** When you click on a comment, this context section will load the video thumbnail, views, likes, dislikes, description, and video author. Note: 11 will collapse/expand this section. You can click on the author profile icon or video thumbnail to open them respectively in your browser.
+
+2. **Comments list.** This list is determined by your search criteria in 3, 4, 5(, and 9/10). 
+
+3. **Select the group and it's group items.**
+
+4. **Select a video.** This opens a modal that allows you to search and select a specific video the list comments from.
+
+![](https://i.imgur.com/BQxLJB4.png)
+
+5. **Comment search criteria.**
+
+6. **Comment author.** You can click this to open the comment author's profile in your browser.
+
+7. **Show more / Reply.** This opens the comment modal. Show more opens the collapsed version, Reply in the expanded form. When signed into an account, the Reply section allows you to select and account and even open your comment in the browser when sent.
+
+![](https://i.imgur.com/c4tNHqA.png)
+
+8. **View comment thread.** This will list the parent comment and all replies under it in the comments list (2). This will also change the bottom to have a 'Back to Results' button to go back where you came from.
+
+![](https://i.imgur.com/QIlISWE.png)
+
+9. **Pagination controls.** Go to the first page, back a page, forward a page, to the last page.
+
+10. **Custom page.** Click in this field and enter a number between 1 and the max page count to the right of it. This is easier to get anywhere in the results list.
+
+11. **Context sidebar toggle.** Collapses and expands the video context sidebar.
+
+12. **Query sidebar toggle.** Collapses and expands the query sidebar.
+
+## Search YouTube Section
+
