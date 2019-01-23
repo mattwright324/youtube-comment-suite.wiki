@@ -1,5 +1,3 @@
-# Overview of the interface
-
 Below is a screenshot with numbered component(s) of the interface and descriptions of what they are and a quick snippet of what it does. If the result is visual, an image included below the description.
 
 ![First opening window](https://i.imgur.com/6xB7oH2.jpg)
