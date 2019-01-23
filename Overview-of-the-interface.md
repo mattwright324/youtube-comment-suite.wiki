@@ -21,6 +21,7 @@ This is the section that will be opened up when first opening the application.
 5. **Refresh the group.** This is how you start downloading comments and videos in the group. Clicking the refresh button will open a modal where you can continue to start the refresh or cancel.
 
 ![](https://i.imgur.com/WA0W5UH.png)
+![](https://i.imgur.com/V6gbe2p.png)
 
 6. **Reload group information.** This reloads the content displayed in 5, 8, and 9. This will automatically be trigger after a refresh.
 
