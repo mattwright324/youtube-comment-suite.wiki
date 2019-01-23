@@ -31,7 +31,9 @@ This is the section that will be opened up when first opening the application.
 
 8. **GroupItems list.** This will be a list of channel(s), playlist(s), and/or video(s). 
 
-9. **Group stats.** This will show you comments by week, videos published by week, and various stats about those comments and videos as shown. About videos will list the top 10 of different categories and the top 25 of commentators in about viewers.
+9. **Group stats.** This will show you comments by week, videos published by week, and various stats about those comments and videos as shown. About videos will list the top 10 of different categories and the top 25 of commentators in about viewers. Hovering over data points in the graphs will display a popup with the data value and date range.
+
+![](https://i.imgur.com/YAHvvLO.png)
 
 10. **Manually add or remove item(s) to the group.** 
 
