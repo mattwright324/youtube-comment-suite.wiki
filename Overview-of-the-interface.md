@@ -30,6 +30,14 @@ This is the section that will be opened up when first opening the application.
 
 8. **GroupItems list.** This will be a list of channel(s), playlist(s), and/or video(s). 
 
+9. **Group stats.** This will show you comments by week, videos published by week, and various stats about those comments and videos as shown. About videos will list the top 10 of different categories and the top 25 of commentators in about viewers.
+
+10. **Manually add or remove item(s) to the group.** 
+
+![](https://i.imgur.com/rizGrLj.png)
+![](https://i.imgur.com/W4fu1ym.png)
+![](https://i.imgur.com/zkjqAhH.png)
+
 ## Search Comments Section
 
 ![](https://i.imgur.com/0BoqedG.png)
@@ -66,3 +74,20 @@ This is the section that will be opened up when first opening the application.
 
 ## Search YouTube Section
 
+![](https://i.imgur.com/layvcCO.jpg)
+
+1. **Search type.** Search YouTube normally or by location. Location gives you coordinate, distance, and a geolocation button in the query section (2).
+
+![](https://i.imgur.com/we77mt4.png)
+
+2. **Query section.** Search YouTube like you would normally.
+
+3. **Videos list.** Results from your video search. Select as many as you need and click (4) to add your selected videos, playlists, or channels as group items to an existing group or new group.
+
+4. **Add selected to a group.** Either add your items as group items to an existing group or create a new one to add them to.
+
+![](https://i.imgur.com/pX5zDtU.png)
+
+5. **Clear results list.** This clears the list of (3).
+
+6. **List the next page of video results.** This will infinitely add to the bottom of the list of (3).
