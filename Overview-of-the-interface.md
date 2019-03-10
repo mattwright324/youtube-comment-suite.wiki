@@ -1,7 +1,7 @@
 Below are screenshots with numbered component(s) of the interface and descriptions of what they are and a quick snippet of what it does. If the result is visual, an image included below the description.
 
 ## Managed Groups Section
-This is the section that will be opened up when first opening the application.
+This is the section that will be opened up when first opening the application. Here you can manage your groups: create new ones, add and remove items, and see general stats.
 
 ![First opening window](https://i.imgur.com/6xB7oH2.jpg)
 
@@ -42,6 +42,7 @@ This is the section that will be opened up when first opening the application.
 ![](https://i.imgur.com/zkjqAhH.png)
 
 ## Search Comments Section
+This section allows you to search and list comments from what you've downloaded in the Manage Groups section.
 
 ![](https://i.imgur.com/0BoqedG.png)
 
@@ -76,6 +77,7 @@ This is the section that will be opened up when first opening the application.
 12. **Query sidebar toggle.** Collapses and expands the query sidebar.
 
 ## Search YouTube Section
+This section lets you search YouTube for content to add to groups. An in-app solution to quickly add content instead of having to search YouTube manually and copying URLs.
 
 ![](https://i.imgur.com/layvcCO.jpg)
 
