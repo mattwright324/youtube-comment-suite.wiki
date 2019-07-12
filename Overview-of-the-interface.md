@@ -20,8 +20,8 @@ This is the section that will be opened up when first opening the application. H
 
 5. **Refresh the group.** This is how you start downloading comments and videos in the group. Clicking the refresh button will open a modal where you can continue to start the refresh or cancel.
 
-![](https://i.imgur.com/WA0W5UH.png)
-![](https://i.imgur.com/V6gbe2p.png)
+![Refresh modal first opened](https://i.imgur.com/WA0W5UH.png)
+![During a refresh](https://i.imgur.com/TXcKZnV.png)
 
 6. **Reload group information.** This reloads the content displayed in 5, 8, and 9. This will automatically be trigger after a refresh.
 
@@ -37,14 +37,14 @@ This is the section that will be opened up when first opening the application. H
 
 10. **Manually add or remove item(s) to the group.** 
 
-![](https://i.imgur.com/rizGrLj.png)
-![](https://i.imgur.com/W4fu1ym.png)
-![](https://i.imgur.com/zkjqAhH.png)
+![Add item modal](https://i.imgur.com/lpgSZEQ.png)
+![Remove item(s) modal](https://i.imgur.com/W4fu1ym.png)
+![Remove all modal](https://i.imgur.com/zkjqAhH.png)
 
 ## Search Comments Section
 This section allows you to search and list comments from what you've downloaded in the Manage Groups section.
 
-![](https://i.imgur.com/0BoqedG.png)
+![](https://i.imgur.com/8UzY9Po.png)
 
 1. **Video context sidebar.** When you click on a comment, this context section will load the video thumbnail, views, likes, dislikes, description, and video author. Note: 11 will collapse/expand this section. You can click on the author profile icon or video thumbnail to open them respectively in your browser.
 
@@ -75,6 +75,10 @@ This section allows you to search and list comments from what you've downloaded 
 11. **Context sidebar toggle.** Collapses and expands the video context sidebar.
 
 12. **Query sidebar toggle.** Collapses and expands the query sidebar.
+
+13. **Export Results.** Allows you to export content to a more readily usable format, JSON. More details about how it works are in the Help tab of the modal.
+
+![Export modal](https://i.imgur.com/KQFxzZx.png)
 
 ## Search YouTube Section
 This section lets you search YouTube for content to add to groups. An in-app solution to quickly add content instead of having to search YouTube manually and copying URLs.
