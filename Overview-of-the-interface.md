@@ -6,7 +6,7 @@ This is the section that will be opened up when first opening the application. H
 ![First opening window](https://i.imgur.com/6xB7oH2.jpg)
 
 1. **Tabbed sections.** You'll use these to get between searching comments, managing groups, and searching YouTube for content to add to groups.
-2. **Settings.** This opens the settings overlay where you can customize some things, sign into YouTube accounts to use for replying with, and maintenance of the database. To set a custom YouTube API key and have all 1 million quota units for yourself, follow this guide [to get your own API key](https://developers.google.com/youtube/v3/getting-started).
+2. **Settings.** This opens the settings overlay where you can customize some things, sign into YouTube accounts to use for replying with, and maintenance of the database. To set a custom YouTube API key and have all 1 million quota units for yourself, follow this guide [to get your own API key](https://developers.google.com/youtube/v3/getting-started) - I recommend the custom API key for heavy users or those using it on large channels / videos.
 
 ![](https://i.imgur.com/UuQYXvX.png)
 
