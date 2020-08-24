@@ -1,5 +1,3 @@
-# Ubuntu Installation
-
 ## Begin (all versions)
 1. Download `youtube-comment-suite-v#.#.#.zip`
 2. Right click `youtube-comment-suite-v#.#.#.zip` and extract
