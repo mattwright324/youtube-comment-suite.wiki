@@ -1,8 +1,8 @@
 Start with the Begin section, move onto your specific Ubuntu version instructions, then finish with the End section at the bottom.
 
 ## Begin (all versions)
-1. Download `youtube-comment-suite-v#.#.#.zip`
-2. Right click `youtube-comment-suite-v#.#.#.zip` and extract
+1. Download `youtube-comment-suite-#.#.#.zip`
+2. Right click `youtube-comment-suite-#.#.#.zip` and extract
 3. Move application folder to desired location
 
 ## Ubuntu 16, 17
@@ -35,10 +35,10 @@ sudo rm /etc/apt/sources.list.d/ubuntu-bionic-temp.list
 Next `cd` to the application folder and run the following to enable double-click running the jar file like in Windows.
 
 ```sh
-sudo chmod +x youtube-comment-suite-v1.4.2.jar
+sudo chmod +x youtube-comment-suite-1.4.2.jar
 ```
 
-Alternatively you could just run `java -jar youtube-comment-suite-v1.4.2.jar` in the terminal to run it each time.
+Alternatively you could just run `java -jar youtube-comment-suite-1.4.2.jar` in the terminal to run it each time.
 
 While running it seems that generated programs folders and files from using the app are not created in the application folder like they should be but are instead put in the user home. 
 
