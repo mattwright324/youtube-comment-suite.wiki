@@ -1,7 +1,7 @@
 Start with the Begin section, move onto your specific Ubuntu version instructions, then finish with the End section at the bottom.
 
 ## Begin (all versions)
-1. Download `youtube-comment-suite-#.#.#.zip`
+1. Download `youtube-comment-suite-#.#.#.zip` from [latest releases](https://github.com/mattwright324/youtube-comment-suite/releases/latest)
 2. Right click `youtube-comment-suite-#.#.#.zip` and extract
 3. Move application folder to desired location
 
