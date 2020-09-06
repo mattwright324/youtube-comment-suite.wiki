@@ -40,7 +40,7 @@ sudo chmod +x youtube-comment-suite-1.4.2.jar
 
 Alternatively you could just run `java -jar youtube-comment-suite-1.4.2.jar` in the terminal to run it each time.
 
-While running it seems that generated programs folders and files from using the app are not created in the application folder like they should be but are instead put in the user home. 
+While running it seems that generated programs folders and files from using the app are not created in the application folder like they should be but are instead put in the user home -- see issue [#52](../issues/52).
 
 ### Notes
 When downloading and running certain older Ubuntu versions, I ran into an issue with update/upgrade where sources `does not have a Release file.` since they are no longer supported. [This solution helped fix this issue.](https://askubuntu.com/a/999870/526249)
