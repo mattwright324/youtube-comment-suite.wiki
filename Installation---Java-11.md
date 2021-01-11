@@ -12,14 +12,14 @@ javaw --module-path "$JAVAFX_SDK_LOCATION_LIB$" --add-modules ALL-MODULE-PATH -j
 
 Example commands assuming I downloaded JavaFX 15.0.1, placed it somewhere, and YCS 1.4.3
 
-For example in Windows, placing the sdk in Program Files, I would do the following
+For example in Windows CMD, placing the sdk in Program Files, I would do the following
 
 ```batch
 > cd .\Desktop\youtube-comment-suite-v1.4.3\
 > javaw --module-path "C:\Program Files\javafx-sdk-15.0.1\lib" --add-modules ALL-MODULE-PATH -jar youtube-comment-suite-1.4.3.jar
 ```
 
-For example in Ubuntu, placing the sdk in user home, I would do the following
+For example in Ubuntu Desktop terminal, placing the sdk in user home, I would do the following
 
 ```bash
 $ cd ~/youtube-comment-suite-v1.4.3
