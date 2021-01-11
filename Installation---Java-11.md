@@ -26,4 +26,4 @@ $ cd ~/youtube-comment-suite-v1.4.3
 $ javaw --module-path "~/javafx-sdk-15.0.1/lib" --add-modules ALL-MODULE-PATH -jar youtube-comment-suite-1.4.3.jar
 ```
 
-Of course you could make a batch or bash file to run this command.
+Of course, you could make a batch `bat` or bash `sh` file to run this without opening CMD/terminal every time.
