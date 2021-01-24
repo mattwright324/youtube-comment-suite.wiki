@@ -1,3 +1,5 @@
+Follow this guide if you would like to move your groups/comments/data from one version to another.
+
 # 1.3.x - 1.4.x
 
 This is compatible with any version between 1.3.x and 1.4.x and you can change between them fairly easily.
