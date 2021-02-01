@@ -18,7 +18,7 @@ This is the section that will be opened up when first opening the application. H
 
 ![](https://i.imgur.com/07fVKbZ.png)
 
-5. **Refresh the group.** This is how you start downloading comments and videos in the group. The refresh is customizable to download only how much you need. Ignore videos past a certain time, only grab comment threads and replies up to _N_ API-pages of 100 per page, order comments by newest or top. Clicking the refresh button will open a modal where you can continue to start the refresh or cancel.
+5. **Refresh the group.** This is how you start downloading comments/replies and video meta in the group. The refresh is customizable to download only how much you need. Ignore videos past a certain time, only grab comment threads and replies up to _N_ API-pages of 100 per page, order comments by newest or top. Clicking the refresh button will open a modal where you can continue to start the refresh or cancel.
 
 ![Refresh modal first opened](https://i.imgur.com/meZbm1b.png)
 ![During a refresh](https://i.imgur.com/TXcKZnV.png)
