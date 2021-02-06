@@ -48,7 +48,15 @@ This section allows you to search and list comments from what you've downloaded 
 
 1. **Video context sidebar.** When you click on a comment, this context section will load the video thumbnail, views, likes, dislikes, description, and video author. Note: 11 will collapse/expand this section. You can click on the author profile icon or video thumbnail to open them respectively in your browser.
 
-2. **Comments list.** This list is determined by your search criteria in 3, 4, 5(, and 9/10). 
+2. **Comments list.** This list is determined by your search criteria in 3, 4, 5(, and 9/10).
+
+**Context menu** Right clicking in the comments list will bring up actions for selected comment(s). They all do as described.
+
+![](https://i.imgur.com/QMislWC.png)
+
+**Manage tags** Choosing the manage tags context menu option will bring up this modal to add and remove tags on selected comment(s).
+
+![](https://i.imgur.com/jpk4YGg.png)
 
 3. **Select the group and it's group items.**
 
