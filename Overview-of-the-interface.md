@@ -84,9 +84,9 @@ This section allows you to search and list comments from what you've downloaded 
 
 12. **Query sidebar toggle.** Collapses and expands the query sidebar.
 
-13. **Export Results.** Allows you to export content to a more readily usable format, JSON. More details about how it works are in the Help tab of the modal.
+13. **Export Results.** Allows you to export content to more readily usable formats, CSV or JSON. There is also an option to export comments in a single file (default) or separated by video.
 
-![Export modal](https://i.imgur.com/KQFxzZx.png)
+![Export modal](https://i.imgur.com/xCtoUv6.png)
 
 ## Search YouTube Section
 This section lets you search YouTube for content to add to groups. An in-app solution to quickly add content instead of having to search YouTube manually and copying URLs.
