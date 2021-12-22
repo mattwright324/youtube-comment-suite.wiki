@@ -21,6 +21,6 @@ Each user who wishes to sign-in with their account(s) must create their own proj
 ## Setup YCS
 
 1. Once you created your credentials, go into the YCS Settings and copy/paste your client id and client secret into the account section.
-2. Sign in with your test accounts. 
+2. Sign in with your designated test accounts. Copy/paste the refresh token back into the app to complete sign in.
 3. If you wish to add more you must add them as test users on the project in the Cloud Console.
 
