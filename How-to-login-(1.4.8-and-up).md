@@ -1,6 +1,6 @@
 In the settings there is a section for logging in so you can make replies in-app and download held-for-review comments on refresh for videos you own.
 
-Older versions of YCS has used my own hard-coded credentials but I likely can't get verified as this app is open source and bundling credentials in the code is against the rules. There is also a 100 user cap for unverified apps which my bundled credentials have been filled.
+Older versions of YCS has used my own hard-coded credentials but I likely can't get verified as this app is open source and bundling credentials in the code is against the rules. There is also a 100 user cap for unverified apps which my bundled credentials have been filled up already.
 
 If you have previously signed in with my old credentials, remove them and sign back in with your own credentials.
 
