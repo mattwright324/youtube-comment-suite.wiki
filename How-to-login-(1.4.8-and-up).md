@@ -20,6 +20,8 @@ Each user who wishes to sign-in with their account(s) must create their own proj
     - Set as Desktop App
     - Once created, save this client id and secret.
 
+Note, if using an old project you created before, double check that the YouTube API daily quota isn't set as `0` as this means it was disabled due to not being used. You may have to create a new project to get quota again.
+
 ## Setup YCS
 
 1. Once you created your credentials, go into the YCS Settings and copy/paste your client id and client secret into the account section.
