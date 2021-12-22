@@ -11,9 +11,11 @@ Each user who wishes to sign-in with their account(s) must create their own proj
 1. Sign into [Google Cloud Console](https://console.cloud.google.com)
 2. Create a project. Name it whatever you want, it doesn't matter.
 3. Go to the `Library` section of the project and enable the `YouTube Data API v3`
-4. Go to the `OAuth consent screen` section of the project
+4. Go to the `OAuth consent screen` section of the project and configure
     - Set as External
-    - Add the email(s) for the accounts you plan to sign in with to the `Test users` section
+    - `OAuth consent screen`: Easiest to use the project name in the app name. Use whatever email you wish as support/developer.
+    - `Scopes`: Select `.../auth/youtube.force-ssl`. This is a sensitive scope that allows you to retrieve held-for-review comments.
+    - `Test users`: Add the email(s) for the accounts you plan to sign in with.
 5. Go to the `Credentials` section of the project and `Create credentials` choosing `OAuth client ID`
     - Set as Desktop App
     - Once created, save this client id and secret.
