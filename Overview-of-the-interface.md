@@ -6,7 +6,7 @@ This is the section that will be opened up when first opening the application. H
 ![First opening window](https://i.imgur.com/6xB7oH2.jpg)
 
 1. **Tabbed sections.** You'll use these to get between searching comments, managing groups, and searching YouTube for content to add to groups.
-2. **Settings.** This opens the settings overlay where you can customize some things, sign into YouTube accounts to use for replying with, and maintenance of the database. To set a custom YouTube API key, follow this guide [to get your own API key](https://developers.google.com/youtube/v3/getting-started). Note: this project by default has 1 million quota allotted per day. New projects are only given 10,000 and may not fit your needs if you try creating one.
+2. **Settings.** This opens the settings overlay where you can customize some things, ~~sign into YouTube accounts to use for replying with~~, and maintenance of the database. To set a custom YouTube API key, follow this guide [to get your own API key](https://developers.google.com/youtube/v3/getting-started). Note: this project by default has 1 million quota allotted per day. New projects are only given 10,000 and may not fit your needs if you try creating one.
 
 ![](https://i.imgur.com/UuQYXvX.png)
 
@@ -68,7 +68,7 @@ This section allows you to search and list comments from what you've downloaded 
 
 6. **Comment author.** You can click this to open the comment author's profile in your browser.
 
-7. **Show more / Reply.** This opens the comment modal. Show more opens the collapsed version, Reply in the expanded form. When signed into an account, the Reply section allows you to select and account and even open your comment in the browser when sent.
+7. **Show more ~~/ Reply~~.** This opens the comment modal. Show more opens the collapsed version, ~~Reply in the expanded form. When signed into an account, the Reply section allows you to select and account and even open your comment in the browser when sent.~~
 
 ![](https://i.imgur.com/c4tNHqA.png)
 
