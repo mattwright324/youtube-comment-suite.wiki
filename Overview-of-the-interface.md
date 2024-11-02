@@ -8,7 +8,7 @@ This is the section that will be opened up when first opening the application. H
 1. **Tabbed sections.** You'll use these to get between searching comments, managing groups, and searching YouTube for content to add to groups.
 2. **Settings.** This opens the settings overlay where you can customize some things, and maintenance of the database. To set a custom YouTube API key, follow this guide [to get your own API key](https://developers.google.com/youtube/v3/getting-started). Note: this project by default has 1 million quota allotted per day. New projects are only given 10,000 and may not fit your needs if you try creating one.
 
-![](https://i.imgur.com/UuQYXvX.png)
+![](https://i.imgur.com/deiVA1S.png)
 
 3. **Select a group to manage or create a new one to manage.** Creating a group will open a modal.
 
@@ -74,7 +74,7 @@ This section allows you to search and list comments from what you've downloaded 
 
 7. **Show more** This opens the comment modal.
 
-![](https://i.imgur.com/c4tNHqA.png)
+![](https://i.imgur.com/0KxZE2f.png)
 
 8. **View comment thread.** This will list the parent comment and all replies under it in the comments list (2). This will also change the bottom to have a 'Back to Results' button to go back where you came from.
 
