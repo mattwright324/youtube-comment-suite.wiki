@@ -6,7 +6,7 @@ This is the section that will be opened up when first opening the application. H
 ![First opening window](https://i.imgur.com/6xB7oH2.jpg)
 
 1. **Tabbed sections.** You'll use these to get between searching comments, managing groups, and searching YouTube for content to add to groups.
-2. **Settings.** This opens the settings overlay where you can customize some things, ~~sign into YouTube accounts to use for replying with~~, and maintenance of the database. To set a custom YouTube API key, follow this guide [to get your own API key](https://developers.google.com/youtube/v3/getting-started). Note: this project by default has 1 million quota allotted per day. New projects are only given 10,000 and may not fit your needs if you try creating one.
+2. **Settings.** This opens the settings overlay where you can customize some things, and maintenance of the database. To set a custom YouTube API key, follow this guide [to get your own API key](https://developers.google.com/youtube/v3/getting-started). Note: this project by default has 1 million quota allotted per day. New projects are only given 10,000 and may not fit your needs if you try creating one.
 
 ![](https://i.imgur.com/UuQYXvX.png)
 
@@ -22,6 +22,10 @@ This is the section that will be opened up when first opening the application. H
 
 ![Refresh modal first opened](https://i.imgur.com/meZbm1b.png)
 ![During a refresh](https://i.imgur.com/TXcKZnV.png)
+
+The refresh modal will now also force you to decide to refresh or delete the group data if it has exceed 30 days since the last refresh. This is required by YouTube API Terms of Service.
+
+![Force refresh 30 days](https://i.imgur.com/WZWZhLz.png)
 
 6. **Reload group information.** This reloads the content displayed in 5, 8, and 9. This will automatically be trigger after a refresh.
 
@@ -44,9 +48,9 @@ This is the section that will be opened up when first opening the application. H
 ## Search Comments Section
 This section allows you to search and list comments from what you've downloaded in the Manage Groups section.
 
-![](https://i.imgur.com/8UzY9Po.png)
+![](https://i.imgur.com/steduGM.png)
 
-1. **Video context sidebar.** When you click on a comment, this context section will load the video thumbnail, views, likes, dislikes, description, and video author. Note: 11 will collapse/expand this section. You can click on the author profile icon or video thumbnail to open them respectively in your browser.
+1. **Video context sidebar.** When you click on a comment, this context section will load the video thumbnail, views, likes, description, and video author. Note: 11 will collapse/expand this section. You can click on the author profile icon or video thumbnail to open them respectively in your browser.
 
 2. **Comments list.** This list is determined by your search criteria in 3, 4, 5(, and 9/10).
 
@@ -68,7 +72,7 @@ This section allows you to search and list comments from what you've downloaded 
 
 6. **Comment author.** You can click this to open the comment author's profile in your browser.
 
-7. **Show more ~~/ Reply~~.** This opens the comment modal. Show more opens the collapsed version, ~~Reply in the expanded form. When signed into an account, the Reply section allows you to select and account and even open your comment in the browser when sent.~~
+7. **Show more** This opens the comment modal.
 
 ![](https://i.imgur.com/c4tNHqA.png)
 
@@ -83,10 +87,6 @@ This section allows you to search and list comments from what you've downloaded 
 11. **Context sidebar toggle.** Collapses and expands the video context sidebar.
 
 12. **Query sidebar toggle.** Collapses and expands the query sidebar.
-
-13. **Export Results.** Allows you to export content to more readily usable formats, CSV or JSON. There is also an option to export comments in a single file (default) or separated by video.
-
-![Export modal](https://i.imgur.com/xCtoUv6.png)
 
 ## Search YouTube Section
 This section lets you search YouTube for content to add to groups. An in-app solution to quickly add content instead of having to search YouTube manually and copying URLs.
